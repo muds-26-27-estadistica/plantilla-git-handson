@@ -5,7 +5,7 @@ from pathlib import Path
 
 DATOS = Path(__file__).parent / "datos_ejemplo.csv"
 
-UMBRAL_ALERTA = 100
+UMBRAL_ALERTA = 90
 
 
 def leer_ventas(ruta):
