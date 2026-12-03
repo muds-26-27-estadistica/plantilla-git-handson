@@ -36,7 +36,7 @@ cd nombre-del-repositorio
 
 La primera vez se abrirá una ventana del navegador para iniciar sesión en GitHub. Es normal.
 
-Ejecutad `python analisis.py`. Debe salir `En alerta: Madrid, Sevilla`... o no, según el umbral. Anotad qué sale, lo compararéis al final.
+Ejecutad `python analisis.py`. Ahora mismo debe salir `En alerta: ninguna`, porque falta calcular las medias. Lo compararéis al final.
 
 ## 2. Cada uno crea su rama (los dos)
 
