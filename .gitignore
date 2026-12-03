@@ -1,0 +1,23 @@
+# Datos reales y salidas: nunca al repositorio
+data/
+datos_reales/
+*.xlsx
+*.parquet
+output/
+
+# Credenciales
+.env
+.env.*
+*.key
+secrets.*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Editor y sistema
+.vscode/
+.DS_Store
+Thumbs.db
