@@ -21,11 +21,13 @@ git config --global user.name "Vuestro Nombre"
 git config --global user.email "el-email-de-vuestra-cuenta-de-GitHub"
 ```
 
-También tenéis que haber aceptado la invitación al repositorio que llegó a vuestro correo.
+También tenéis que tener cuenta en GitHub y saber el nombre de usuario de vuestra pareja.
 
-## 1. Clonar (los dos)
+## 1. Crear el repositorio de la pareja (A) y clonar (los dos)
 
-En la página del repositorio, botón verde **Code**, copiad la URL HTTPS.
+**A**: abrid https://github.com/muds-26-27-estadistica/plantilla-git-handson y pulsad **Use this template**, luego **Create a new repository**. Ponedle de nombre `git-handson`, marcad **Private** y crearlo. Después, en el repositorio nuevo: **Settings**, **Collaborators**, **Add people**, y añadid a B con su usuario. **B** recibe un correo y tiene que aceptar la invitación.
+
+**Los dos**: en la página del repositorio de A, botón verde **Code**, copiad la URL HTTPS.
 
 En VS Code: `Ctrl+Shift+P`, escribid `Git: Clone`, pegad la URL y elegid una carpeta. O en terminal:
 
@@ -143,7 +145,7 @@ Debéis ver las dos ramas que se unen. Ejecutad `python analisis.py`: debe salir
 
 | Mensaje | Qué pasa | Qué hacer |
 |---|---|---|
-| `Authentication failed` o `Permission denied` | No has aceptado la invitación o has iniciado sesión con otra cuenta | Acepta la invitación en el correo. Si sigue, borra la credencial guardada en Windows (Administrador de credenciales, `git:https://github.com`) y repite el push |
+| `Authentication failed` o `Permission denied` | B no ha aceptado la invitación o has iniciado sesión con otra cuenta | Acepta la invitación (B) en el correo. Si sigue, borra la credencial guardada en Windows (Administrador de credenciales, `git:https://github.com`) y repite el push |
 | `rejected ... (non-fast-forward)` o `fetch first` | Alguien ha subido a esa rama antes que tú | `git pull` y vuelve a hacer `git push` |
 | `You have unmerged paths` | Tienes un conflicto sin terminar | Resuelve los ficheros marcados, `git add` y `git commit` |
 | `HEAD detached at ...` | Te has quedado en un commit suelto, no en una rama | `git switch nombre-de-tu-rama` |
