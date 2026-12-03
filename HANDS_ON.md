@@ -115,11 +115,11 @@ Hablad entre vosotros y decidid qué valor se queda. Elegid en VS Code *Accept C
 ```
 python analisis.py
 git add analisis.py
-git commit
+git commit --no-edit
 git push
 ```
 
-`git commit` sin `-m` abre un mensaje ya preparado que podéis dejar tal cual.
+`--no-edit` usa el mensaje que Git ya ha preparado para la fusión. Si omitís esa opción, se puede abrir un editor de texto en la terminal (Vim) y es fácil quedarse atascado.
 
 ## 7. Segundo pull request (B abre, A revisa)
 
